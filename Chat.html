@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Chat</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="chat-container">
+  <div class="sidebar">
+    <div class="sidebar-header">
+      <h2>Users</h2>
+    </div>
+    <ul id="usersList"></ul>
+    <div class="sidebar-footer">
+      <button id="logoutBtn" onclick="logout()">Logout</button>
+    </div>
+  </div>
+  
+  <div class="chat-area">
+    <div id="selectedUser" class="chat-header">Select a user to start chatting</div>
+    <div id="messagesArea" class="messages-area"></div>
+    <div id="inputArea" class="input-area" style="display:none">
+       <input id="messageInput" placeholder="Type a message...">
+       <button id="sendBtn" onclick="sendMessage()">Send</button>
+    </div>
+  </div>
+</div>
+
+<script type="module" src="chat.js"></script>
+<script type="module" src="config.js"></script>
+</body>
+</html>
